@@ -1,6 +1,6 @@
 # Lộ trình ProofChat
 
-Trang này chỉ liệt kê tính năng. Mốc chưa xong không ghi ngày. Cập nhật: 2026-12-30.
+Trang này chỉ liệt kê tính năng đã có và đang làm. Tính năng đang làm không ghi ngày. Cập nhật: 2026-12-31.
 
 ## Đã có
 
@@ -16,8 +16,6 @@ Mở ứng dụng PhoenixKey rồi quét mã trên màn hình đăng nhập là 
 
 Dùng được trong cả chat riêng và nhóm. Người gửi xoá được tin của mình cho mọi người trong phòng.
 
-## Đang làm
-
 ### Gọi thoại và gọi video
 
 Gọi từ phòng chat riêng. Hai bên đọc bốn từ hiện trên màn hình để biết không có ai chen giữa cuộc gọi.
@@ -25,6 +23,8 @@ Gọi từ phòng chat riêng. Hai bên đọc bốn từ hiện trên màn hìn
 ### Đường dẫn riêng cho nhóm
 
 Mỗi nhóm có một tên ngắn, người mới mở đường dẫn sẽ gặp trang giới thiệu trước khi vào.
+
+## Đang làm
 
 ### Đăng nhập một chạm trên web
 
@@ -37,23 +37,3 @@ Máy của bạn tự nhận ra cụm từ khôi phục ví hoặc giấy tờ t
 ### Chống quấy rối
 
 Gặp tin xấu, bạn gửi báo cáo ngay tại tin đó. Gặp người quấy rầy, bạn chặn họ mà không cần rời phòng chat.
-
-## Tiếp theo
-
-### Nhóm mở
-
-Ai có đường dẫn đều tự vào được nhóm mở mà tin nhắn vẫn mã hoá đầu cuối, kèm bộ lọc tin rác chạy trên máy người dùng.
-
-### Tìm trong phòng chat
-
-Tìm lại tin cũ ngay trên thiết bị, không gửi từ khoá lên máy chủ.
-
-## Về sau
-
-### Bot trong nhóm
-
-Người dùng tự tạo bot. Bot là một thành viên hiện rõ trong nhóm, chỉ đọc được phòng mà nó được mời vào.
-
-### Đọc lại tin cũ trên thiết bị mới
-
-Khôi phục danh tính PhoenixKey thì đọc lại được tin nhắn cũ.
