@@ -1,0 +1,2 @@
+# Two trailing spaces are a hard line break in Markdown.
+*.md whitespace=-blank-at-eol
