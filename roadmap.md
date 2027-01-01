@@ -1,0 +1,39 @@
+# Lộ trình ProofChat
+
+Trang này chỉ liệt kê tính năng đã có và đang làm. Tính năng đang làm không ghi ngày. Cập nhật: 2026-12-31.
+
+## Đã có
+
+### Tin nhắn chỉ người trong phòng đọc được
+
+Phòng hai người và phòng nhóm đều mã hoá bằng MLS (RFC 9420). Nội dung tin, kể cả câu hỏi và lựa chọn của bình chọn, chỉ thiết bị của người trong phòng giải mã được. Máy chủ chỉ lưu tin ở dạng đã khoá, nhưng vẫn thấy những thông tin cần để vận hành phòng như cảm xúc, phiếu bầu và tin được ghim.
+
+### Đăng nhập bằng PhoenixKey
+
+Mở ứng dụng PhoenixKey rồi quét mã trên màn hình đăng nhập là vào. Bạn không phải nhớ mật khẩu hay lập thêm tài khoản.
+
+### Trả lời, thả cảm xúc, ghim tin và bình chọn
+
+Dùng được trong cả chat riêng và nhóm. Người gửi xoá được tin của mình cho mọi người trong phòng.
+
+### Gọi thoại và gọi video
+
+Gọi từ phòng chat riêng. Hai bên đọc bốn từ hiện trên màn hình để biết không có ai chen giữa cuộc gọi.
+
+### Đường dẫn riêng cho nhóm
+
+Mỗi nhóm có một tên ngắn, người mới mở đường dẫn sẽ gặp trang giới thiệu trước khi vào.
+
+## Đang làm
+
+### Đăng nhập một chạm trên web
+
+Bấm một nút, xác nhận trên PhoenixKey rồi quay lại ProofChat. Mã QR vẫn dùng được.
+
+### Nhắc trước khi gửi nội dung nhạy cảm
+
+Máy của bạn tự nhận ra cụm từ khôi phục ví hoặc giấy tờ tuỳ thân và nhắc trước khi gửi. Việc kiểm diễn ra trên máy, không gửi nội dung đi đâu.
+
+### Chống quấy rối
+
+Gặp tin xấu, bạn gửi báo cáo ngay tại tin đó. Gặp người quấy rầy, bạn chặn họ mà không cần rời phòng chat.
